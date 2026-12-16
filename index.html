@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TJ Digital Solutions</title>
+<meta name="claude:search" content="Website for TJ Digital Solutions, a mobile game publisher for Google Play. It lists publishing services, a five-step process, the upcoming game Bug on a Wire with screenshots, a game submission form, FAQ and contact details. Bright sky-blue and desert-orange cartoon style with a bug on a telephone wire.">
+<meta name="description" content="TJ Digital Solutions publishes mobile games on Google Play: store listing, testing, launch, user acquisition and monetization for independent Android developers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a cheerful game publisher's website
+   IDEA a telephone line strung across a desert sky, sections are stops along the wire
+   PICTURE hero scene: sky, desert hills, two poles, three sagging wires with a lime bug, coins and a crow
+   COLOUR sky blue #1f6fd6 dominant, desert clay #a8521d support, bug lime #8bd630 accent, white and sand grounds
+   TYPE Baloo 2 800 for display + Nunito for text
+   LAYOUT title and first-game card across the sky, scene full-bleed beneath; phone stacks title, card, scene */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1424);--ink:light-dark(#13203a,#eaf0fa);--muted:light-dark(#4b5872,#a9b6cc);--sand:light-dark(#fbf0df,#111b2e);--line:light-dark(#ead9bf,#25334e);--card:light-dark(#ffffff,#16223a);--sky:light-dark(#1f6fd6,#0b2148);--sky2:light-dark(#6db5f7,#1d4885);--lime:#8bd630;--limeink:#173d04;--clay:light-dark(#a8521d,#6e3310);--coin:#f5b915;--hill1:light-dark(#eeb072,#3b2b20);--hill2:light-dark(#d98a43,#2e2117);--ground:light-dark(#b8682c,#22180f);--pole:light-dark(#7a4a24,#4d3018);--tree:light-dark(#3f9b3a,#2a6a28);--tree2:light-dark(#2e7d2b,#1f521e);--cloud:light-dark(#ffffff,#2b4776);--deep:light-dark(#13203a,#060b16)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,system-ui,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.2vw,46px)}
+h3{font-size:21px;line-height:1.2}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(44px,6vw,92px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font:800 17px/1 "Baloo 2",Nunito,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--coin);outline-offset:3px}
+.lime{background:var(--lime);color:var(--limeink);box-shadow:0 4px 0 #4f8f12}
+.ghost{border-color:currentColor;background:transparent;color:inherit}
+.pill{display:inline-block;background:var(--coin);color:#3a2600;font:800 14px/1 Nunito,sans-serif;padding:7px 12px;border-radius:999px;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto!important}}
+</style>
+</head>
+<body id="top">
+
+<style>
+.hero{background:linear-gradient(180deg,var(--sky) 0 60%,var(--sky2));color:#fff}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;max-width:1240px;margin:0 auto;padding:18px max(5vw,16px) 0}
+.brand{display:flex;align-items:center;gap:10px;font:800 25px/1 "Baloo 2",Nunito,sans-serif;text-decoration:none;color:#fff;white-space:nowrap}
+.nav{display:flex;align-items:center;gap:4px 22px;flex-wrap:wrap}
+.nav a{color:#fff;text-decoration:none;font-weight:700;padding:10px 0}
+.nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.nav .btn{padding:0 18px;min-height:44px;font-size:16px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px 56px;align-items:center;max-width:1240px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px) 8px}
+.hero h1{font-size:clamp(40px,6.2vw,70px)}
+.lead{font-size:clamp(17px,1.6vw,19px);max-width:36em;margin-top:18px;color:#f1f7ff}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.first{background:var(--card);color:var(--ink);border-radius:22px;padding:14px;box-shadow:0 6px 0 rgba(0,0,0,.14)}
+.first img{border-radius:14px;width:100%;aspect-ratio:1024/500;object-fit:cover}
+.first-body{padding:14px 6px 4px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.first small{display:block;color:var(--muted);font-weight:700;font-size:14px}
+.first a{font-weight:800;color:var(--sky)}
+:root[data-theme=dark] .first a{color:#8cc4ff}
+.scene{height:clamp(190px,25vw,310px);position:relative}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.coin{animation:bob 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.coin:nth-of-type(2){animation-delay:.3s}.coin:nth-of-type(3){animation-delay:.6s}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .first a{color:#8cc4ff}}
+@media (max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr)}.first{max-width:520px}}
+@media (max-width:600px){.nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;gap:18px;padding-bottom:4px}.nav a{flex:none}.nav .btn{display:none}.first{padding:10px}.first-body{padding:12px 4px 2px}.pill{white-space:normal}}
+</style>
+<header class="hero">
+  <div class="topbar">
+    <a class="brand" href="#top" aria-label="TJ Digital Solutions home">
+      <svg width="40" height="30" viewBox="0 0 40 30" aria-hidden="true"><path d="M2 6 Q20 22 38 6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><ellipse cx="23" cy="9" rx="7" ry="5" fill="#8bd630" stroke="#173d04" stroke-width="1.6"/><circle cx="16.5" cy="7" r="3.6" fill="#8bd630" stroke="#173d04" stroke-width="1.6"/></svg>
+      TJ Digital Solutions
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#games">Games</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a class="btn lime" href="#submit">Submit your game</a>
+    </nav>
+  </div>
+  <div class="hero-grid">
+    <div>
+      <h1>We bring mobile games to Google Play</h1>
+      <p class="lead">TJ Digital Solutions helps independent developers launch, grow and earn from their Android games. Store page, testing, marketing and monetization are all handled by one team.</p>
+      <div class="cta">
+        <a class="btn lime" href="#submit">Submit your game</a>
+        <a class="btn ghost" href="#services">See what we do</a>
+      </div>
+    </div>
+    <a class="first" href="#games" style="text-decoration:none">
+      <img src="assets/bug-on-a-wire-feature.webp" alt="Bug on a Wire feature graphic: a green bug and a crow on a telephone wire with coins">
+      <div class="first-body">
+        <div><small>Our first game</small><h3>Bug on a Wire</h3></div>
+        <span class="pill">Coming soon to Google Play</span>
+      </div>
+    </a>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice">
+      <g fill="var(--cloud)" opacity=".95"><ellipse cx="330" cy="46" rx="46" ry="18"/><ellipse cx="365" cy="36" rx="34" ry="20"/><ellipse cx="300" cy="40" rx="26" ry="14"/><ellipse cx="930" cy="40" rx="50" ry="17"/><ellipse cx="962" cy="30" rx="30" ry="18"/></g>
+      <path d="M0 215 C150 185 300 192 450 205 S760 178 900 198 S1100 186 1200 204 V300 H0Z" fill="var(--hill1)"/>
+      <path d="M0 242 C200 220 400 236 600 232 S1000 214 1200 236 V300 H0Z" fill="var(--hill2)"/>
+      <rect y="266" width="1200" height="34" fill="var(--ground)"/>
+      <g id="trees">
+        <g transform="translate(230 238)"><rect x="-3" y="-22" width="6" height="24" fill="var(--pole)"/><circle cx="0" cy="-30" r="14" fill="var(--tree)"/><circle cx="7" cy="-26" r="10" fill="var(--tree2)"/></g>
+        <g transform="translate(470 236) scale(.8)"><rect x="-3" y="-22" width="6" height="24" fill="var(--pole)"/><circle cx="0" cy="-30" r="14" fill="var(--tree)"/><circle cx="7" cy="-26" r="10" fill="var(--tree2)"/></g>
+        <g transform="translate(860 232) scale(1.1)"><rect x="-3" y="-22" width="6" height="24" fill="var(--pole)"/><circle cx="0" cy="-30" r="14" fill="var(--tree)"/><circle cx="7" cy="-26" r="10" fill="var(--tree2)"/></g>
+        <g transform="translate(1150 240) scale(.9)"><rect x="-3" y="-22" width="6" height="24" fill="var(--pole)"/><circle cx="0" cy="-30" r="14" fill="var(--tree)"/><circle cx="7" cy="-26" r="10" fill="var(--tree2)"/></g>
+      </g>
+      <g id="poles">
+        <g><rect x="110" y="56" width="20" height="230" fill="var(--pole)"/><rect x="110" y="56" width="5" height="230" fill="#fff" opacity=".18"/><rect x="78" y="70" width="84" height="12" rx="2" fill="var(--pole)"/><rect x="88" y="60" width="9" height="11" rx="2" fill="#f2f4f7"/><rect x="116" y="60" width="9" height="11" rx="2" fill="#f2f4f7"/><rect x="144" y="60" width="9" height="11" rx="2" fill="#f2f4f7"/></g>
+        <g><rect x="1070" y="56" width="20" height="230" fill="var(--pole)"/><rect x="1070" y="56" width="5" height="230" fill="#fff" opacity=".18"/><rect x="1038" y="70" width="84" height="12" rx="2" fill="var(--pole)"/><rect x="1048" y="60" width="9" height="11" rx="2" fill="#f2f4f7"/><rect x="1076" y="60" width="9" height="11" rx="2" fill="#f2f4f7"/><rect x="1104" y="60" width="9" height="11" rx="2" fill="#f2f4f7"/></g>
+      </g>
+      <g fill="none" stroke-linecap="round">
+        <path d="M92 66 Q600 168 1052 66" stroke="#7d8798" stroke-width="5"/><path d="M92 65 Q600 167 1052 65" stroke="#e7ebf1" stroke-width="2"/>
+        <path d="M148 66 Q600 186 1108 66" stroke="#7d8798" stroke-width="5"/><path d="M148 65 Q600 185 1108 65" stroke="#e7ebf1" stroke-width="2"/>
+        <path d="M120 64 Q600 150 1080 64" stroke="#7d8798" stroke-width="5"/><path d="M120 63 Q600 149 1080 63" stroke="#f3f5f8" stroke-width="2"/>
+      </g>
+      <g>
+        <g class="coin"><circle cx="520" cy="83" r="12" fill="#d99a06"/><circle cx="520" cy="83" r="9" fill="var(--coin)"/><rect x="518.5" y="77" width="3" height="12" rx="1.5" fill="#d99a06"/></g>
+        <g class="coin"><circle cx="580" cy="84" r="12" fill="#d99a06"/><circle cx="580" cy="84" r="9" fill="var(--coin)"/><rect x="578.5" y="78" width="3" height="12" rx="1.5" fill="#d99a06"/></g>
+        <g class="coin"><circle cx="640" cy="84" r="12" fill="#d99a06"/><circle cx="640" cy="84" r="9" fill="var(--coin)"/><rect x="638.5" y="78" width="3" height="12" rx="1.5" fill="#d99a06"/></g>
+      </g>
+      <g transform="translate(760 102) rotate(-3.4)" stroke="#215a08" stroke-linecap="round">
+        <path d="M-6 -7 L-11 0 M6 -6 L4 0 M18 -7 L22 0" stroke-width="3" fill="none"/>
+        <ellipse cx="8" cy="-19" rx="25" ry="14" fill="#8bd630" stroke-width="2.5"/>
+        <path d="M0 -31 Q-3 -19 0 -7 M10 -33 Q7 -19 10 -5 M20 -31 Q17 -19 20 -8" stroke-width="2" fill="none" opacity=".7"/>
+        <path d="M-24 -33 Q-30 -48 -22 -53 M-17 -34 Q-16 -49 -7 -51" stroke-width="3" fill="none"/>
+        <circle cx="-20" cy="-25" r="11" fill="#8bd630" stroke-width="2.5"/>
+        <circle cx="-25" cy="-28" r="4.6" fill="#fff" stroke="none"/><circle cx="-26.5" cy="-28" r="2.2" fill="#111" stroke="none"/>
+      </g>
+      <g transform="translate(300 90) rotate(-8)">
+        <path d="M-4 -8 V0 M5 -8 V0" stroke="var(--coin)" stroke-width="3" stroke-linecap="round"/>
+        <path d="M-15 -26 L-40 -14 L-13 -13Z" fill="#14141a"/>
+        <ellipse cx="0" cy="-22" rx="20" ry="15" fill="#1d1d25"/>
+        <ellipse cx="-4" cy="-21" rx="12" ry="8" fill="#0f0f14"/>
+        <circle cx="15" cy="-37" r="11" fill="#1d1d25"/>
+        <path d="M24 -40 L40 -36 L24 -32Z" fill="var(--coin)"/>
+        <circle cx="18" cy="-40" r="3.6" fill="#fff"/><circle cx="19" cy="-40" r="1.7" fill="#111"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<style>
+.head-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:36px}
+.head-row p{color:var(--muted);font-size:17px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.svc{border:1.5px solid var(--line);border-radius:20px;padding:24px;background:var(--card)}
+.ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--lime) 28%,transparent);color:light-dark(#2a6a0a,#b6f07a);margin-bottom:16px}
+.ico svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.svc p{color:var(--muted);margin-top:8px}
+@media (max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.head-row{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head-row">
+      <h2>What we handle once your game is built</h2>
+      <p>You focus on making the game. We take care of everything it needs to reach players and earn on Google Play.</p>
+    </div>
+    <div class="grid3">
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg></div><h3>Store listing and ASO</h3><p>Titles, icons, screenshots and descriptions written to be found in Google Play search.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Testing and QA</h3><p>Play-testing on real devices, crash and performance fixes, and a clean pass through Play Console review.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24"><path d="M5 21V4h11l-2 4 2 4H5"/></svg></div><h3>Launch planning</h3><p>A soft launch in test markets, the right release track and a launch date that makes sense.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14c2.8 0 4.5 2 4.5 5"/></svg></div><h3>User acquisition</h3><p>Ad campaigns and cross-promotion, judged by what each new player costs.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 9.5v5"/></svg></div><h3>Monetization</h3><p>Ads and in-app purchases set up to earn without pushing players away.</p></article>
+      <article class="svc"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-7M2 20h20"/></svg></div><h3>Analytics and live ops</h3><p>Retention and revenue tracking, regular updates and in-game events.</p></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{background:var(--sand)}
+.steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;position:relative}
+.steps::before{content:"";position:absolute;left:4%;right:4%;top:24px;height:4px;border-radius:4px;background:#8b95a5}
+.steps li{position:relative}
+.node{position:relative;width:50px;height:50px;border-radius:50%;background:var(--lime);color:var(--limeink);border:4px solid var(--sand);display:grid;place-items:center;font:800 22px/1 "Baloo 2",sans-serif;margin-bottom:16px}
+.steps p{color:var(--muted);margin-top:6px}
+@media (max-width:900px){.steps{grid-template-columns:minmax(0,1fr);gap:22px}.steps::before{left:23px;right:auto;top:10px;bottom:10px;width:4px;height:auto}.steps li{padding-left:72px;min-height:50px}.node{position:absolute;left:0;top:-4px;margin:0}}
+</style>
+<section class="band how" id="how">
+  <div class="wrap">
+    <h2>From your build to a player's phone</h2>
+    <ol class="steps">
+      <li><span class="node">1</span><h3>Send us your game</h3><p>A build, a gameplay video or a store link. Early prototypes are welcome.</p></li>
+      <li><span class="node">2</span><h3>We review and plan</h3><p>We play it, study the market and agree a plan and revenue share with you.</p></li>
+      <li><span class="node">3</span><h3>Polish and test</h3><p>Store assets, ads and analytics go in, and we test on a range of devices.</p></li>
+      <li><span class="node">4</span><h3>Launch</h3><p>A soft launch first, then the full release on Google Play.</p></li>
+      <li><span class="node">5</span><h3>Grow</h3><p>Campaigns, updates and a report every month.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.games{background:linear-gradient(180deg,var(--sky),color-mix(in srgb,var(--sky) 80%,#000));color:#fff}
+.game{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:32px 56px;align-items:center}
+.game-art img{width:100%;border-radius:22px;border:6px solid #fff;aspect-ratio:1024/500;object-fit:cover}
+.game small{font-weight:800;font-size:15px;color:#d6e8ff}
+.game h2{margin:6px 0 12px}
+.game .note{margin-top:16px;font-size:17px}
+.game .about{margin-top:12px;color:#e3efff}
+.feats{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;font-weight:700}
+.feats li{display:flex;gap:10px;align-items:center}
+.feats svg{flex:none;width:26px;height:26px}
+.game .cta{align-items:center}
+.mailtxt{font-weight:700;color:#d6e8ff;overflow-wrap:anywhere}
+.shots-wrap{margin-top:44px}
+.shots-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+.shots-head h3{font-size:24px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:2px solid #fff;background:transparent;color:#fff;font:800 20px/1 Nunito,sans-serif;cursor:pointer}
+.shots{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.shots figure{flex:0 0 clamp(170px,22vw,270px);margin:0;scroll-snap-align:start}
+.shots img{width:100%;border-radius:16px;aspect-ratio:540/960;object-fit:cover;background:#0d2a55}
+.shots figcaption{margin-top:8px;font-weight:700;text-align:center}
+@media (max-width:900px){.game{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.feats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band games" id="games">
+  <div class="wrap">
+    <div class="game">
+      <div class="game-art"><img src="assets/bug-on-a-wire-feature.webp" alt="Bug on a Wire: a green bug and a black crow on a sagging telephone wire, with gold coins between them"></div>
+      <div>
+        <small>Our first game</small>
+        <h2>Bug on a Wire</h2>
+        <span class="pill">Coming soon to Google Play</span>
+        <p class="note">TJ Digital Solutions is getting Bug on a Wire ready for upload to Google Play. It will be the first game released under our name.</p>
+        <p class="about">You play a little green bug crawling along telephone wires over the desert. Switch between three wires, jump, and keep clear of the crows perched ahead while you scoop up coins. Every peck costs a heart, the speed meter climbs the longer you last, and every run is a shot at your best time.</p>
+        <ul class="feats">
+          <li><svg viewBox="0 0 26 26"><path d="M5 17c0-5 4-8 8-8l3-3 1 3 5 1-4 2c0 4-3 7-8 7z" fill="#1d1d25"/><path d="M17 9l5 1-4 1z" fill="#f5b915"/></svg>Dodge the crows</li>
+          <li><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="10" fill="#d99a06"/><circle cx="13" cy="13" r="7.5" fill="#f5b915"/><rect x="11.5" y="8" width="3" height="10" rx="1.5" fill="#d99a06"/></svg>Grab the coins</li>
+          <li><svg viewBox="0 0 26 26"><path d="M13 22S3 15.5 3 9.5A5 5 0 0 1 13 7a5 5 0 0 1 10 2.5C23 15.5 13 22 13 22z" fill="#ff4d5e"/></svg>Three hearts per run</li>
+          <li><svg viewBox="0 0 26 26"><path d="M14 2 5 15h7l-2 9 10-14h-7z" fill="#f5b915"/></svg>Beat your best time</li>
+        </ul>
+        <div class="cta">
+          <a class="btn lime" href="mailto:tjdigitalsolutions001@gmail.com?subject=Bug%20on%20a%20Wire%20launch">Email us about the launch</a>
+          <span class="mailtxt">tjdigitalsolutions001@gmail.com</span>
+        </div>
+      </div>
+    </div>
+    <div class="shots-wrap">
+      <div class="shots-head">
+        <h3>Screenshots</h3>
+        <div class="arrows" id="shotctl"><button type="button" id="prev" aria-label="Previous screenshot">&lsaquo;</button><button type="button" id="next" aria-label="Next screenshot">&rsaquo;</button></div>
+      </div>
+      <div class="shots" id="shots" tabindex="0" aria-label="Bug on a Wire screenshots">
+        <figure><img src="assets/shot-1-dodge-the-crows.webp" alt="Gameplay: the green bug on the middle wire with crows ahead" loading="lazy"><figcaption>Dodge the crows</figcaption></figure>
+        <figure><img src="assets/shot-2-grab-the-coins.webp" alt="Gameplay: the bug collecting a line of gold coins on the wire" loading="lazy"><figcaption>Grab the coins</figcaption></figure>
+        <figure><img src="assets/shot-3-dont-get-pecked.webp" alt="Gameplay: a crow pecks the player and one heart is lost" loading="lazy"><figcaption>Don't get pecked</figcaption></figure>
+        <figure><img src="assets/shot-4-beat-your-best-time.webp" alt="Game over screen showing run time, best time and coins collected" loading="lazy"><figcaption>Beat your best time</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.why{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:28px 56px;align-items:start}
+.why > div > p{color:var(--muted);margin-top:14px;font-size:17px}
+.perks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.perks li{border:1.5px solid var(--line);border-radius:20px;padding:22px;background:var(--card)}
+.perks svg{width:30px;height:30px;margin-bottom:10px}
+.perks p{color:var(--muted);margin-top:6px}
+@media (max-width:900px){.why{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.perks{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band">
+  <div class="wrap why">
+    <div><h2>Publish your game with us</h2><p>A small team that treats your game as if it were our own.</p></div>
+    <ul class="perks">
+      <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="13" fill="#8bd630"/><path d="m9 15 4 4 8-8" stroke="#173d04" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>One team, start to finish</h3><p>You work with a single contact person through the whole journey.</p></li>
+      <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="13" fill="#8bd630"/><path d="m9 15 4 4 8-8" stroke="#173d04" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Clear terms</h3><p>The revenue share is agreed in writing before any work begins.</p></li>
+      <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="13" fill="#8bd630"/><path d="m9 15 4 4 8-8" stroke="#173d04" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Monthly reports</h3><p>Installs, retention and revenue, sent to you every month.</p></li>
+      <li><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="13" fill="#8bd630"/><path d="m9 15 4 4 8-8" stroke="#173d04" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Your game stays yours</h3><p>Your name stays on the game and you have a say in the big decisions.</p></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.submit{background:var(--sand)}
+.sub-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:28px 56px;align-items:start}
+.sub-grid > div > p{color:var(--muted);margin-top:14px;font-size:17px}
+.sub-grid .mail{font-weight:800;color:var(--ink);overflow-wrap:anywhere}
+form{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px}
+.f{display:grid;gap:6px}
+.f.full{grid-column:1/-1}
+label{font-weight:800;font-size:15px}
+label b{color:#d23a2a}
+input,select,textarea{font:16px/1.4 Nunito,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid light-dark(#cdbfa8,#3a4a68);border-radius:12px;padding:11px 12px;width:100%;min-height:46px}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid color-mix(in srgb,var(--lime) 70%,transparent);border-color:#4f8f12}
+.req{color:var(--muted);font-size:14px;align-self:center}
+.done{grid-column:1/-1;border-radius:16px;background:color-mix(in srgb,var(--lime) 18%,var(--card));border:1.5px solid color-mix(in srgb,var(--lime) 60%,transparent);padding:18px}
+.done h3{font-size:20px}
+.done p{margin-top:6px}
+.done pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border-radius:12px;padding:12px;margin:12px 0 0;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;max-height:240px;overflow:auto}
+.done .cta{margin-top:14px}
+.done .ghost{color:var(--ink)}
+#copied{font-weight:700;font-size:15px;align-self:center}
+@media (max-width:900px){.sub-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band submit" id="submit">
+  <div class="wrap sub-grid">
+    <div>
+      <h2>Submit your game</h2>
+      <p>Tell us about your game. When you press the button, your details are put into an email to <span class="mail">tjdigitalsolutions001@gmail.com</span> that you can send from your email app or copy.</p>
+    </div>
+    <form id="sub" novalidate>
+      <div class="f"><label for="f-name">Your name <b>*</b></label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div class="f"><label for="f-email">Email <b>*</b></label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="f"><label for="f-studio">Studio or team</label><input id="f-studio" name="studio" autocomplete="organization"></div>
+      <div class="f"><label for="f-title">Game title <b>*</b></label><input id="f-title" name="title" required></div>
+      <div class="f"><label for="f-genre">Genre</label><select id="f-genre" name="genre"><option>Puzzle</option><option>Arcade</option><option>Casual</option><option>Hyper-casual</option><option>Action</option><option>Racing</option><option>Simulation</option><option>Word or trivia</option><option>Other</option></select></div>
+      <div class="f"><label for="f-stage">Stage</label><select id="f-stage" name="stage"><option>Playable prototype</option><option>Finished but not released</option><option>Live on Google Play</option></select></div>
+      <div class="f full"><label for="f-link">Link to a build, video or store page</label><input id="f-link" name="link" type="url" inputmode="url" placeholder="https://"></div>
+      <div class="f full"><label for="f-about">Tell us about your game</label><textarea id="f-about" name="about"></textarea></div>
+      <div class="f full" style="display:flex;flex-wrap:wrap;gap:12px 18px"><button class="btn lime" type="submit">Prepare my submission</button><span class="req">Fields marked * are required.</span></div>
+      <p id="err" class="f full" role="alert" style="color:#d23a2a;font-weight:700" hidden></p>
+      <div class="done" id="done" tabindex="-1" hidden>
+        <h3>Your submission is ready</h3>
+        <p>Send it from your email app, or copy the details and email them to <b>tjdigitalsolutions001@gmail.com</b>.</p>
+        <pre id="out"></pre>
+        <div class="cta"><a class="btn lime" id="mail" href="mailto:tjdigitalsolutions001@gmail.com">Open in email app</a><button class="btn ghost" type="button" id="copy">Copy details</button><span id="copied" aria-live="polite"></span></div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<style>
+.faq{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:28px 56px;align-items:start}
+details{border-bottom:1.5px solid var(--line)}
+details:first-child{border-top:1.5px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font:800 19px/1.3 "Baloo 2",Nunito,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;background:var(--lime);color:var(--limeink);display:grid;place-items:center;font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 18px;color:var(--muted);max-width:62ch}
+@media (max-width:900px){.faq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="faq">
+  <div class="wrap faq">
+    <h2>Questions developers ask us</h2>
+    <div>
+      <details open><summary>What kinds of games do you publish?</summary><p>Android puzzle, arcade, casual and hyper-casual games, from early prototypes to titles that are already live.</p></details>
+      <details><summary>Does my game need to be finished?</summary><p>No. A playable prototype or a short gameplay video is enough to start the conversation.</p></details>
+      <details><summary>How do you get paid?</summary><p>Through a revenue share that we agree with you in writing before we start, with monthly reports so you always see the numbers.</p></details>
+      <details><summary>Can you help with a game that's already live?</summary><p>Yes. We can take over the store listing, ads and campaigns for a game that is already on Google Play.</p></details>
+      <details><summary>When will Bug on a Wire be on Google Play?</summary><p>We are preparing it for upload to Google Play now. Email us at tjdigitalsolutions001@gmail.com and we will tell you when it goes live.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+.close{background:var(--clay);color:#fff}
+.close .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:center}
+.close p{margin-top:12px;font-size:18px;color:#ffeede}
+.close .cta{margin-top:0}
+@media (max-width:900px){.close .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band close" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Got a game players should see?</h2>
+      <p>Email us at <b style="overflow-wrap:anywhere">tjdigitalsolutions001@gmail.com</b> or send your details through the form.</p>
+    </div>
+    <div class="cta"><a class="btn lime" href="#submit">Submit your game</a><a class="btn ghost" href="mailto:tjdigitalsolutions001@gmail.com">Email us</a></div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--deep);color:#e6edf8}
+.foot{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1.4fr);gap:28px 48px}
+.foot .brand{font-size:24px}
+.foot p{color:#aebbd2;margin-top:10px}
+.foot h3{font-size:17px;margin-bottom:10px;color:#fff}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.foot ul a{color:#cfdaec;text-decoration:none;overflow-wrap:anywhere}
+.foot ul a:hover{text-decoration:underline}
+.legal{max-width:1240px;margin:36px auto 0;padding-top:20px;border-top:1px solid #2a3858;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;color:#aebbd2;font-size:14px}
+.legal a{color:#cfdaec}
+@media (max-width:760px){.foot{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.foot > div:first-child{grid-column:1/-1}}
+@media (max-width:440px){.foot{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band">
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="#top"><svg width="40" height="30" viewBox="0 0 40 30" aria-hidden="true"><path d="M2 6 Q20 22 38 6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><ellipse cx="23" cy="9" rx="7" ry="5" fill="#8bd630" stroke="#173d04" stroke-width="1.6"/><circle cx="16.5" cy="7" r="3.6" fill="#8bd630" stroke="#173d04" stroke-width="1.6"/></svg>TJ Digital Solutions</a>
+      <p>Mobile game publishing for Google Play.</p>
+    </div>
+    <div>
+      <h3>Company</h3>
+      <ul><li><a href="#services">Services</a></li><li><a href="#how">How it works</a></li><li><a href="#games">Games</a></li><li><a href="#faq">FAQ</a></li><li><a href="privacy.html">Privacy policy</a></li></ul>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul><li><a href="mailto:tjdigitalsolutions001@gmail.com">tjdigitalsolutions001@gmail.com</a></li><li><a href="#submit">Submit a game</a></li><li><a href="https://play.google.com/store/search?q=TJ%20Digital%20Solutions&amp;c=apps">TJ Digital Solutions on Google Play</a></li></ul>
+    </div>
+  </div>
+  <div class="legal"><span>© 2026 TJ Digital Solutions. Google Play is a trademark of Google LLC.</span><a href="privacy.html">Privacy policy</a></div>
+</footer>
+
+<script>
+{
+  const EMAIL = 'tjdigitalsolutions001@gmail.com';
+  const $ = s => document.querySelector(s);
+  const form = $('#sub'), done = $('#done'), out = $('#out'), err = $('#err');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      const bad = form.querySelector(':invalid');
+      err.textContent = 'Please fill in your name, a valid email and the game title.';
+      err.hidden = false;
+      if (bad) bad.focus();
+      return;
+    }
+    err.hidden = true;
+    const d = new FormData(form);
+    const v = k => String(d.get(k) || '').trim();
+    const text = [
+      'Name: ' + v('name'),
+      'Email: ' + v('email'),
+      'Studio or team: ' + (v('studio') || '-'),
+      'Game title: ' + v('title'),
+      'Genre: ' + v('genre'),
+      'Stage: ' + v('stage'),
+      'Link: ' + (v('link') || '-'),
+      '',
+      'About the game:',
+      v('about') || '-'
+    ].join('\n');
+    out.textContent = text;
+    $('#mail').href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Game submission: ' + v('title')) + '&body=' + encodeURIComponent(text);
+    $('#copied').textContent = '';
+    done.hidden = false;
+    done.focus({ preventScroll: true });
+    done.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+  $('#copy').addEventListener('click', async () => {
+    const msg = $('#copied');
+    try {
+      await navigator.clipboard.writeText('To: ' + EMAIL + '\n\n' + out.textContent);
+      msg.textContent = 'Copied. Paste it into an email to ' + EMAIL + '.';
+    } catch (e2) {
+      const r = document.createRange(); r.selectNodeContents(out);
+      const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+      msg.textContent = 'Copy was blocked here. The text above is selected, so copy it by hand.';
+    }
+  });
+  const shots = $('#shots'), ctl = $('#shotctl');
+  const step = dir => {
+    const fig = shots.querySelector('figure');
+    const w = fig ? fig.getBoundingClientRect().width + 20 : 300;
+    shots.scrollBy({ left: dir * w, behavior: 'smooth' });
+  };
+  $('#prev').addEventListener('click', () => step(-1));
+  $('#next').addEventListener('click', () => step(1));
+  shots.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { step(1); e.preventDefault(); }
+    if (e.key === 'ArrowLeft') { step(-1); e.preventDefault(); }
+  });
+  const shotsRO = new ResizeObserver(() => { ctl.style.visibility = shots.scrollWidth > shots.clientWidth + 4 ? 'visible' : 'hidden'; });
+  shotsRO.observe(shots);
+}
+</script>
+</body>
+</html>
